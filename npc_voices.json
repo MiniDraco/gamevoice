@@ -1,0 +1,152 @@
+{
+  "Cairne Bloodhoof": {
+    "voice_id": "v0050",
+    "bucket": "adult_male",
+    "register": "deep",
+    "sex": "male",
+    "race": "Tauren",
+    "ctype": "Humanoid",
+    "pitch": -4.0,
+    "formant": 1.0924999999999998
+  },
+  "Sylvanas Windrunner": {
+    "voice_id": "v0110",
+    "bucket": "adult_female",
+    "register": "undead",
+    "sex": "female",
+    "race": "Undead",
+    "ctype": "Undead",
+    "pitch": -4.0,
+    "formant": 0.9936000000000001
+  },
+  "Gelbin Mekkatorque": {
+    "voice_id": "v0231",
+    "bucket": "young_male",
+    "register": "natural",
+    "sex": "male",
+    "race": "Gnome",
+    "ctype": "Humanoid",
+    "pitch": 2.0,
+    "formant": 1.0
+  },
+  "Jaina Proudmoore": {
+    "voice_id": "v0158",
+    "bucket": "adult_female",
+    "register": "natural",
+    "sex": "female",
+    "race": "Human",
+    "ctype": "Humanoid",
+    "pitch": 0.0,
+    "formant": 1.0
+  },
+  "Ragnaros": {
+    "voice_id": "v0028",
+    "bucket": "adult_male",
+    "register": "fae",
+    "sex": "male",
+    "race": "unknown",
+    "ctype": "Elemental",
+    "pitch": -0.5,
+    "formant": 1.25
+  },
+  "Some Murloc": {
+    "voice_id": "v0055",
+    "bucket": "adult_male",
+    "register": "natural",
+    "sex": "unknown",
+    "race": "unknown",
+    "ctype": "Beast",
+    "pitch": 3.0,
+    "formant": 0.92
+  },
+  "ConservatorIlthalaine": {
+    "voice_id": "v0010",
+    "bucket": "adult_male",
+    "register": "natural",
+    "sex": "unknown",
+    "race": "unknown",
+    "ctype": "unknown",
+    "pitch": -2.0,
+    "formant": 1.08
+  },
+  "Conservatorllthalaine": {
+    "voice_id": "v0064",
+    "bucket": "adult_male",
+    "register": "natural",
+    "sex": "male",
+    "race": "unknown",
+    "ctype": "Humanoid",
+    "pitch": -2.0,
+    "formant": 1.08
+  },
+  "Narrator": {
+    "voice_id": "v0073",
+    "bucket": "adult_male",
+    "register": "natural",
+    "sex": "unknown",
+    "race": "unknown",
+    "ctype": "unknown",
+    "pitch": 2.0,
+    "formant": 0.85
+  },
+  "nume": {
+    "voice_id": "v0096",
+    "bucket": "adult_male",
+    "register": "natural",
+    "sex": "unknown",
+    "race": "unknown",
+    "ctype": "unknown",
+    "pitch": 0.0,
+    "formant": 1.0
+  },
+  "yiockenspie": {
+    "voice_id": "v0061",
+    "bucket": "adult_male",
+    "register": "natural",
+    "sex": "unknown",
+    "race": "unknown",
+    "ctype": "unknown",
+    "pitch": -3.0,
+    "formant": 1.08
+  },
+  "Conservator Ilthalaine": {
+    "voice_id": "v0007",
+    "bucket": "adult_male",
+    "register": "natural",
+    "sex": "male",
+    "race": "Night Elf",
+    "ctype": "Humanoid",
+    "pitch": -2.0,
+    "formant": 1.15
+  },
+  "Lyncs": {
+    "voice_id": "v0174",
+    "bucket": "adult_female",
+    "register": "natural",
+    "sex": "unknown",
+    "race": "unknown",
+    "ctype": "unknown",
+    "pitch": 4.0,
+    "formant": 0.92
+  },
+  "mx,emora": {
+    "voice_id": "v0084",
+    "bucket": "adult_male",
+    "register": "natural",
+    "sex": "unknown",
+    "race": "unknown",
+    "ctype": "unknown",
+    "pitch": 0.0,
+    "formant": 1.0
+  },
+  "Test": {
+    "voice_id": "v0061",
+    "bucket": "adult_male",
+    "register": "natural",
+    "sex": "male",
+    "race": "x",
+    "ctype": "y",
+    "pitch": -3.0,
+    "formant": 1.08
+  }
+}

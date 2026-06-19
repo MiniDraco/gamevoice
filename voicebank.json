@@ -1,0 +1,8017 @@
+{
+  "seed": "gamevoice-vat-v1",
+  "engine": "kokoro",
+  "count": 500,
+  "buckets": {
+    "adult_male": 100,
+    "adult_female": 100,
+    "young_male": 70,
+    "young_female": 70,
+    "elder_male": 50,
+    "elder_female": 50,
+    "child_male": 30,
+    "child_female": 30
+  },
+  "voices": [
+    {
+      "id": "v0001",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_fenrir",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0002",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0003",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0004",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0005",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0006",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0007",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0008",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": "bm_george",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0009",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_santa",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0010",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_fenrir",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0011",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0012",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_liam",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0013",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_michael",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0014",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0015",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0016",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0017",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0018",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0019",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0020",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": "bm_lewis",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0021",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0022",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0023",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0024",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0025",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0026",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0027",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_michael",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0028",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0029",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0030",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0031",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0032",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0033",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_onyx",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0034",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_eric",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0035",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0036",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0037",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0038",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0039",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0040",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0041",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0042",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": "bm_lewis",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0043",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0044",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0045",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0046",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0047",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0048",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0049",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0050",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0051",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0052",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_michael",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0053",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0054",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0055",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0056",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0057",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_fenrir",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0058",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0059",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0060",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0061",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0062",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_santa",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0063",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0064",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": "bm_george",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0065",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0066",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0067",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": "bm_lewis",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0068",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0069",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0070",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_liam",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0071",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0072",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0073",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0074",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0075",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0076",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_michael",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0077",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0078",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0079",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0080",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0081",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0082",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0083",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": "bm_fable",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0084",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_liam",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0085",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0086",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_eric",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0087",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0088",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_onyx",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0089",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0090",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0091",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0092",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": "am_michael",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0093",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0094",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0095",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0096",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0097",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0098",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_liam",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0099",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0100",
+      "engine": "kokoro",
+      "bucket": "adult_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0101",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0102",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0103",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0104",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0105",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0106",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0107",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_aoede",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0108",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0109",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0110",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0111",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0112",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0113",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0114",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0115",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0116",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0117",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0118",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0119",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0120",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0121",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0122",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0123",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0124",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0125",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0126",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0127",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": "af_kore",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0128",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0129",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0130",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0131",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0132",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0133",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0134",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0135",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0136",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0137",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0138",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0139",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0140",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0141",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0142",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_nova",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0143",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_bella",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0144",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0145",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0146",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0147",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": "af_aoede",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0148",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0149",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0150",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0151",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": "af_river",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0152",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": "bf_lily",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0153",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": "af_nova",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0154",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": "af_river",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0155",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0156",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0157",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0158",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0159",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0160",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0161",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_river",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0162",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0163",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": "af_kore",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0164",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0165",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0166",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0167",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0168",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0169",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_river",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0170",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": "bf_emma",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0171",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0172",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0173",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0174",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0175",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0176",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_aoede",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0177",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0178",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0179",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0180",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_nova",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0181",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0182",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0183",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_nova",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0184",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0185",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": "af_nova",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0186",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0187",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_river",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0188",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0189",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0190",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0191",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0192",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0193",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0194",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": "af_jessica",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0195",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0196",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0197",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0198",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": "af_nova",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0199",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0200",
+      "engine": "kokoro",
+      "bucket": "adult_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "adult"
+      }
+    },
+    {
+      "id": "v0201",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0202",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0203",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0204",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0205",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0206",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0207",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0208",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0209",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0210",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0211",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0212",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0213",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": "am_liam",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0214",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_onyx",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0215",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0216",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0217",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0218",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0219",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_santa",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0220",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0221",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0222",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_liam",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0223",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0224",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0225",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0226",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_eric",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0227",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_fenrir",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0228",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_santa",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0229",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_fenrir",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0230",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0231",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0232",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_eric",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0233",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0234",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0235",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0236",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": "bm_george",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0237",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0238",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0239",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0240",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": "am_fenrir",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0241",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_echo",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0242",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0243",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0244",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_santa",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0245",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0246",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0247",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0248",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0249",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0250",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0251",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0252",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": "bm_lewis",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0253",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0254",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0255",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0256",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0257",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0258",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0259",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0260",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_michael",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0261",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0262",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_echo",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0263",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0264",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0265",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0266",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0267",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0268",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": "am_onyx",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0269",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0270",
+      "engine": "kokoro",
+      "bucket": "young_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0271",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0272",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0273",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0274",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0275",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": "af_bella",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0276",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0277",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0278",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0279",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0280",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": "bf_lily",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0281",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0282",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0283",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0284",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0285",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0286",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0287",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0288",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0289",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0290",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0291",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_kore",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0292",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_aoede",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0293",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0294",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0295",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_bella",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0296",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0297",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0298",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0299",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0300",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0301",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_bella",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0302",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": "bf_isabella",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0303",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0304",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0305",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0306",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0307",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0308",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0309",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_kore",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0310",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0311",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0312",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0313",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0314",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0315",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0316",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0317",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0318",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0319",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0320",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0321",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0322",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0323",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_jessica",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0324",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0325",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0326",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0327",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0328",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0329",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0330",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0331",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 2.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0332",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0333",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0334",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0335",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0336",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": "bf_isabella",
+      "blend_ratio": 0.5,
+      "pitch": 2.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0337",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0338",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_kore",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0339",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": "af_river",
+      "blend_ratio": 0.35,
+      "pitch": 2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0340",
+      "engine": "kokoro",
+      "bucket": "young_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "young"
+      }
+    },
+    {
+      "id": "v0341",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0342",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0343",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0344",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0345",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0346",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0347",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0348",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0349",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0350",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0351",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_fenrir",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0352",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0353",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0354",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0355",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0356",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0357",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0358",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0359",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0360",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": "am_puck",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0361",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0362",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0363",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0364",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0365",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0366",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0367",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0368",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0369",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.0,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0370",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": "bm_george",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0371",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_fenrir",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0372",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": "am_onyx",
+      "blend_ratio": 0.5,
+      "pitch": 0.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0373",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_santa",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0374",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0375",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0376",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0377",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": "bm_lewis",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0378",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0379",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": "bm_lewis",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0380",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0381",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0382",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": "am_onyx",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0383",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0384",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0385",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0386",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0387",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_liam",
+      "accent": "us",
+      "blend_partner": "am_onyx",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0388",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0389",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": "am_onyx",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0390",
+      "engine": "kokoro",
+      "bucket": "elder_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": "am_santa",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0391",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -1.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0392",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": "af_sarah",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0393",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_bella",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0394",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": "bf_lily",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0395",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0396",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0397",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0398",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0399",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0400",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0401",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0402",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0403",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0404",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0405",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_aoede",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0406",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0407",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0408",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0409",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": "bf_isabella",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0410",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": "af_jessica",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0411",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 1.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0412",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0413",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0414",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_jessica",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0415",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_kore",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0416",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0417",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0418",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0419",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_nova",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0420",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0421",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": "bf_emma",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0422",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0423",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 0.85,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0424",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": "bf_emma",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0425",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_nicole",
+      "blend_ratio": 0.35,
+      "pitch": 0.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0426",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 0.85,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0427",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": "af_river",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0428",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -3.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0429",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_river",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0430",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": "af_aoede",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0431",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0432",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 0.92,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0433",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0434",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": "af_sky",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0435",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": "af_kore",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0436",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_sarah",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": -4.0,
+      "formant": 0.85,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0437",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": "af_jessica",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0438",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": "bf_lily",
+      "blend_ratio": 0.35,
+      "pitch": -2.0,
+      "formant": 1.0,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0439",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": "af_nova",
+      "blend_ratio": 0.5,
+      "pitch": -2.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0440",
+      "engine": "kokoro",
+      "bucket": "elder_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 0.0,
+      "formant": 0.92,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "elder"
+      }
+    },
+    {
+      "id": "v0441",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_santa",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0442",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0443",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0444",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0445",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0446",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0447",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0448",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0449",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0450",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0451",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_fenrir",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0452",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0453",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0454",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0455",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "bm_daniel",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0456",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0457",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0458",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_onyx",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0459",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "bm_george",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0460",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_santa",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0461",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "bm_lewis",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0462",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "bm_fable",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0463",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0464",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_puck",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0465",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_echo",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0466",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_michael",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0467",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0468",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_adam",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0469",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0470",
+      "engine": "kokoro",
+      "bucket": "child_male",
+      "base_voice": "am_eric",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "male",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0471",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0472",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0473",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "bf_alice",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0474",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0475",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0476",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0477",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0478",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0479",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0480",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_alloy",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0481",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0482",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0483",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0484",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_river",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0485",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0486",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0487",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_nova",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0488",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_sky",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0489",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0490",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "bf_isabella",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0491",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_jessica",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0492",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.15,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0493",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_heart",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0494",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_nicole",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0495",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_aoede",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0496",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_bella",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 1.0,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0497",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0498",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "af_kore",
+      "accent": "us",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.15,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0499",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "bf_emma",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 4.0,
+      "formant": 1.08,
+      "speed": 0.92,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    },
+    {
+      "id": "v0500",
+      "engine": "kokoro",
+      "bucket": "child_female",
+      "base_voice": "bf_lily",
+      "accent": "gb",
+      "blend_partner": null,
+      "blend_ratio": 0.0,
+      "pitch": 3.0,
+      "formant": 1.08,
+      "speed": 1.08,
+      "tags": {
+        "gender": "female",
+        "age": "child"
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: WoWVoice
+## Notes: Exports quest/gossip text + NPC demographics to a screen data-plate for external voice-over
+## Author: gamevoice
+## SavedVariables: WoWVoiceLog
+## Version: 0.1
+
+WoWVoice.lua
